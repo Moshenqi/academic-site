@@ -136,13 +136,20 @@
       "links": []
     },
     {
-      "title": "When Do Government Warnings Fail? Evidence from a Survey Experiment on Disaster Weather Warnings",
+      "title": "Authoritative Warning and Citizen Compliance in Urban Governance: Evidence from a Survey Experiment on Disaster Weather Warnings",
       "authors": "Xinyang Gao, Xiao Ma*",
       "venue": "Working Paper",
       "year": 2026,
       "status": "",
       "abstract": "Why do government warnings fail to prompt effective protective action? As extreme weather events become more frequent, early warnings have become a central tool of risk governance. This study uses a two-stage survey experiment to examine how severe-weather warnings shape public risk perceptions and intentions to follow recommended protective measures. The results reveal three main findings. First, adding policy guidance or identifying an authoritative source does not significantly increase protective compliance. Second, the public responds differently to different types of authoritative sources. This pattern produces an “authority paradox.” Authoritative sources strengthen confidence in the government’s capacity to manage risks. Yet they may also reduce negative emotional responses and create an “illusion of safety.” As a result, stronger confidence does not necessarily translate into greater compliance and may even reduce intentions to take protective action. Third, discrepancies between warning messages and the public’s immediate experience weaken confidence in the government’s risk-response capacity. This effect is especially pronounced for grassroots authorities, whose reputational resources are more fragile than those of other governance actors. These findings show that the transition from risk cognition to protective behavior is neither direct nor automatic. They also highlight the need to account for both cognitive assessments and emotional responses when designing warning systems in megacities.",
-      "links": []
+      "links": [],
+      "keywords": [
+        "climate hazards",
+        "early warning signals",
+        "authoritative information",
+        "risk perception",
+        "protective action compliance"
+      ]
     }
   ]
 }
