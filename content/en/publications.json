@@ -2,7 +2,6 @@
   "authorLinks": {
     "Xiao Ma": "https://xiao-ma.me/",
     "Weilin Xiao": "https://xwl822.github.io/",
-    "Songpo Yang": "https://www.songpoyang.com/",
     "Wenhui Yang": "https://wenhuiyang.weebly.com/",
     "Duancheng Yang": "https://dcyeo.github.io/",
     "Andreas Wimmer": "https://www.awimmer.com/",
@@ -98,15 +97,6 @@
           "url": "./public/papers/liu-dong-gao-feng-pang-2026-augmenting-research-ideation.pdf"
         }
       ]
-    },
-    {
-      "title": "Looks Like a Representative? Facial Impressions and Representative Activity in China",
-      "authors": "Xinyang Gao, Weilin Xiao, Songpo Yang*",
-      "venue": "Working Paper",
-      "year": 2026,
-      "status": "",
-      "abstract": "Facial impressions shape political selection, but do people who look suited to office also represent more actively once they hold it? We argue that the answer depends on the purposes for which representatives are chosen and on the other posts they hold. We study China’s people’s congresses, where top-down nomination can favor deputies who look capable and dependable and where many deputies are officials. Using a model trained on human ratings to score portraits of 4,565 provincial deputies, we find that deputies have higher perceived competence and trustworthiness than governing officials. Within the congress, however, deputies with higher perceived competence are less likely to submit policy suggestions and submit fewer overall. Perceived trustworthiness, aggressiveness, and attractiveness have no significant association with suggestion activity. The negative participation association appears among government-employed deputies, while the estimate for deputies outside government is close to zero. These findings carry research on political appearance from selection to conduct in office. They show that the impressions that give a representative institution its public face need not bring more active representation, and that where representatives also hold administrative posts, an impression associated with officials’ advancement can accompany less use of the channels of representation.",
-      "links": []
     },
     {
       "title": "“Iron Girls” Go Home: Socialist Institutional Legacies and the Gendered Costs of Market Transition in China",
